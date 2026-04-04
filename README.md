@@ -17,7 +17,6 @@ An end-to-end Retrieval-Augmented Generation (RAG) system that allows users to u
 
 🧱 Architecture
 
-
 User → Upload PDF → Process → Store Embeddings → Ask Question → Get Answer  
 
 
@@ -75,7 +74,6 @@ pip install -r requirements.txt
 3. Add API Key  
 
 Create .env file:  
-
 GOOGLE_API_KEY=your_api_key_here  
 
 4. Run the app
@@ -87,16 +85,11 @@ What is this document about?
 Summarize page 2  
 What does the table show?  
 
-⚠️ Challenges & Learnings   
+⚠️ Challenges & Learnings    
+Extracting tables from PDFs  
 Handling unstructured PDFs   
 Improving retrieval accuracy   
-Reducing hallucination  
-
-🚀 Future Improvements  
-Hybrid search  
-Re-ranking   
-Chat memory   
-Multi-document support  
+Reducing hallucination     
 
 📌 Author   
 
