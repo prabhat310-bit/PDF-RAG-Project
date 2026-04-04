@@ -1,7 +1,6 @@
 📄 PDF RAG System (LLM-Powered Document Q&A)
 
 An end-to-end Retrieval-Augmented Generation (RAG) system that allows users to upload PDF documents and ask questions based on their content using Large Language Models (LLMs).
-
 🚀 Features
 📄 Upload and process PDF documents
 🧠 Extract text, tables, and images
@@ -11,7 +10,6 @@ An end-to-end Retrieval-Augmented Generation (RAG) system that allows users to u
 📊 Table-aware understanding using structured extraction
 📚 Source traceability with page-level metadata
 🌐 Interactive UI built with Streamlit
-
 🧱 Architecture
                 ┌───────────────┐
                 │   User (UI)   │
@@ -43,7 +41,6 @@ An end-to-end Retrieval-Augmented Generation (RAG) system that allows users to u
                 📌 Final Answer
 
 🧠 How It Works
-
 🧾 Ingestion Phase
 Upload PDF
 Extract:
